@@ -15,12 +15,12 @@ Lors d’un entretien, M. Carrare vous explique ses besoins :
 
 - Les visiteurs pourront consulter les activités proposées par notre centre sans devoir créer un compte obligatoirement.
 - Lorsqu’une personne souhaite réserver une activité, elle doit être détentrice d’un compte pour se connecter à la plateforme et devient cliente de SportConnect.
-- Lors de la réservation, le système doit vérifier la disponibilités des places et lorsque c’est complet, le client peut s’inscrire sur la liste d’attente.
+- Lors de la réservation, le système doit vérifier la disponibilité des places et lorsque c’est complet, le client peut s’inscrire sur la liste d’attente.
 - Lorsque la réservation a abouti, le client reçoit automatiquement une confirmation de réservation
 - Certains clients possèdent un abonnement Premium, ils bénéficient alors d’une réduction lorsqu’ils réservent une activité.
 - Un client peut annuler ses réservations. Lorsqu’une place se libère, les personnes inscrites sur la liste d’attentes sont averties.
-- Les moniteurs qui animent des activités vont consulter la listes des clients participants et signaleront les clients absents.
-- Les collaborateurs de l’accueil et M. Carrare pourront ajouter des nouvelles activités, modifier les horaires, les tarifs et les nombres de places disponibles. Ils pourrons aussi supprimer une activité lorsqu’elle n’est plus proposée.
+- Les moniteurs qui animent des activités vont consulter la liste des clients participants et signaleront les clients absents.
+- Les collaborateurs de l’accueil et M. Carrare pourront ajouter des nouvelles activités, modifier les horaires, les tarifs et les nombres de places disponibles. Ils pourront aussi supprimer une activité lorsqu’elle n’est plus proposée.
 - M. Carrare souhaite pouvoir consulter les statistiques de fréquentation de SportConnect.
 
 ## Travail demandé
